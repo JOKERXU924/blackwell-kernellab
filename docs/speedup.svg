@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360">
+<title>Rowwise latency divided by L2 latency. Higher is better.</title>
+<rect width="840" height="360" rx="12" fill="#f6f8fc"/>
+<g font-family="sans-serif" fill="#14263d" font-size="14">
+<text x="30" y="34" font-size="21" font-weight="bold">BF16 down projection · speedup</text>
+<text x="30" y="59">NVIDIA GeForce RTX 5090 · rowwise / L2 · higher is better</text>
+<text x="580" y="38" fill="#1955ac" font-weight="bold">■ Eager</text>
+<rect x="77" y="216.39" width="36" height="83.61" fill="#1955ac"/>
+<text x="95" y="208.39" text-anchor="middle">0.88</text>
+<text x="116" y="328" text-anchor="middle">B2</text>
+<rect x="183" y="176.71" width="36" height="123.29" fill="#1955ac"/>
+<text x="201" y="168.71" text-anchor="middle">1.30</text>
+<text x="222" y="328" text-anchor="middle">B3</text>
+<rect x="289" y="129.21" width="36" height="170.79" fill="#1955ac"/>
+<text x="307" y="121.21" text-anchor="middle">1.80</text>
+<text x="328" y="328" text-anchor="middle">B4</text>
+<rect x="395" y="185.78" width="36" height="114.22" fill="#1955ac"/>
+<text x="413" y="177.78" text-anchor="middle">1.20</text>
+<text x="434" y="328" text-anchor="middle">B5</text>
+<rect x="501" y="163.03" width="36" height="136.97" fill="#1955ac"/>
+<text x="519" y="155.03" text-anchor="middle">1.44</text>
+<text x="540" y="328" text-anchor="middle">B6</text>
+<rect x="607" y="141.35" width="36" height="158.65" fill="#1955ac"/>
+<text x="625" y="133.35" text-anchor="middle">1.67</text>
+<text x="646" y="328" text-anchor="middle">B7</text>
+<rect x="713" y="127.99" width="36" height="172.01" fill="#1955ac"/>
+<text x="731" y="119.99" text-anchor="middle">1.81</text>
+<text x="752" y="328" text-anchor="middle">B8</text>
+<text x="675" y="38" fill="#08786a" font-weight="bold">■ CUDA Graph</text>
+<rect x="119" y="219.24" width="36" height="80.76" fill="#08786a"/>
+<text x="137" y="211.24" text-anchor="middle">0.85</text>
+<rect x="225" y="179.81" width="36" height="120.19" fill="#08786a"/>
+<text x="243" y="171.81" text-anchor="middle">1.27</text>
+<rect x="331" y="137.42" width="36" height="162.58" fill="#08786a"/>
+<text x="349" y="129.42" text-anchor="middle">1.71</text>
+<rect x="437" y="189.82" width="36" height="110.18" fill="#08786a"/>
+<text x="455" y="181.82" text-anchor="middle">1.16</text>
+<rect x="543" y="170.60" width="36" height="129.40" fill="#08786a"/>
+<text x="561" y="162.60" text-anchor="middle">1.36</text>
+<rect x="649" y="151.06" width="36" height="148.94" fill="#08786a"/>
+<text x="667" y="143.06" text-anchor="middle">1.57</text>
+<rect x="755" y="130.12" width="36" height="169.88" fill="#08786a"/>
+<text x="773" y="122.12" text-anchor="middle">1.79</text>
+<path d="M60 205.00 H810" stroke="#ed8626" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="25" y="210.00">1×</text>
+</g></svg>

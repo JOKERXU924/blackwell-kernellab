@@ -63,9 +63,7 @@ def validate_cpu():
     return dict(witness_outputs=original.numel(), reordered_outputs_rejected=rejected)
 
 
-def validate_cuda(expected_uuid, result):
-    from kernel import applicable, project
-
+def setup_cuda(expected_uuid):
     if torch.cuda.device_count() != 1:
         raise ValueError("Set CUDA_VISIBLE_DEVICES to exactly one idle SM120 GPU before launch")
     props = torch.cuda.get_device_properties(0)
@@ -78,6 +76,13 @@ def validate_cuda(expected_uuid, result):
     generator = torch.Generator(device="cuda").manual_seed(5090)
     source = torch.randn((8, WIDTH), device="cuda", dtype=torch.bfloat16, generator=generator)
     weight = torch.randn((ROWS, WIDTH), device="cuda", dtype=torch.bfloat16, generator=generator)
+    return props, source, weight
+
+
+def validate_cuda(expected_uuid, result):
+    from kernel import applicable, project
+
+    props, source, weight = setup_cuda(expected_uuid)
     original, changed, prefix = witness()
     witness_weight = weight.clone()
     witness_weight[:len(prefix)].copy_(prefix)
